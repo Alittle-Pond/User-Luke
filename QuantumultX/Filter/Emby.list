@@ -76,9 +76,6 @@ HOST, emby.run, Emby
 # > 流媒体WaveCloud服务器
 HOST, embyserver.ga, Emby
 
-# > 流媒体Skicat专属服
-HOST, https://skicat.tv, Emby
-
 # > 流媒体Godetia专属服1（猫熊）
 HOST, emby.ssltd.xyz, Emby
 
