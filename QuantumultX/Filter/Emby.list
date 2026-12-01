@@ -1,6 +1,6 @@
 # Emby分流
 # 关键字匹配
-HOST-KEYWORD, emby, Emby
+HOST-KEYWORD, emby
 
 # > 茶百道
 HOST,emby.chapanda.site
@@ -11,6 +11,9 @@ HOST,media.emby.pro
 
 # > 予初
 HOST,aaa.yusen6.ccwu.cc
+HOST,emby.yusen.us.ci
+HOST,embya.yusen.cyou
+HOST,emby.yusen.cc.cd
 
 # > 终点站
 HOST,c.emby.wtf
