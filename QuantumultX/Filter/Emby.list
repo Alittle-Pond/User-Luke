@@ -3,7 +3,8 @@
 HOST-KEYWORD, emby
 
 # > 茶百道
-HOST,emby.chapanda.site
+HOST,live.chapanda.site
+HOST,live.chapanda.sbs
 
 # > 非越媒体库
 HOST,cf.sfcj.org
