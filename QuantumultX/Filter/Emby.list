@@ -1,38 +1,39 @@
 # Emby分流
+
 # 关键字匹配
-HOST-KEYWORD, emby
+HOST-KEYWORD,emby,📽️ Emby
 
 # > 茶百道
-HOST,live.chapanda.site
-HOST,live.chapanda.sbs
+HOST,live.chapanda.site,📽️ Emby
+HOST,live.chapanda.sbs,📽️ Emby
 
 # > 非越媒体库
-HOST,cf.sfcj.org
-HOST,media.emby.pro
+HOST,cf.sfcj.org,📽️ Emby
+HOST,media.emby.pro,📽️ Emby
 
 # > 予初
-HOST,aaa.yusen6.ccwu.cc
-HOST,emby.yusen.us.ci
-HOST,embya.yusen.cyou
-HOST,emby.yusen.cc.cd
+HOST,aaa.yusen6.ccwu.cc,📽️ Emby
+HOST,emby.yusen.us.ci,📽️ Emby
+HOST,embya.yusen.cyou,📽️ Emby
+HOST,emby.yusen.cc.cd,📽️ Emby
 
 # > 终点站
-HOST,c.emby.wtf
+HOST,c.emby.wtf,📽️ Emby
 
 # > 守候网络
-HOST,std.cn2gias.uk
+HOST,std.cn2gias.uk,📽️ Emby
 
 # > 流媒体emby-nexitally服务器
-HOST, emby.nexitally.com, Emby
+HOST,emby.nexitally.com,📽️ Emby
 
 # > 流媒体emby-paoche服务器
-HOST, emby.cjpc.cc, Emby
+HOST,emby.cjpc.cc,📽️ Emby
 
 # > 流媒体emby-flowercloud服务器
-HOST, emby.flowercloud.yt, Emby
+HOST,emby.flowercloud.yt,📽️ Emby
 
 # > 流媒体emby-maying服务器
-HOST, emby.maying.club, Emby
+HOST,emby.maying.club,📽️ Emby
 
 # > 流媒体emby-ytoo服务器
-HOST, emby.ytoo.li, Emby
+HOST,emby.ytoo.li,📽️ Emby
