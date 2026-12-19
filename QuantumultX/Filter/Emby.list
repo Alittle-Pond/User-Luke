@@ -3,6 +3,9 @@
 # 关键字匹配
 HOST-KEYWORD,emby,Emby
 
+# > yuchu
+HOST,yuchu.tv,Emby
+
 # > 茶百道
 HOST,live.chapanda.site,Emby
 HOST,live.chapanda.sbs,Emby
